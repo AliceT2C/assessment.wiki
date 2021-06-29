@@ -6,4 +6,4 @@
 
 
 ## 診断結果
-[こちら]
+[こちら][(Results)](https://github.com/AliceT2C/assessment.wiki.git)
